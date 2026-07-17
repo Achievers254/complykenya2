@@ -1,0 +1,771 @@
+/* ============================================
+   COMPLY WEBSITE STYLES
+   ============================================ */
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ============================================
+   HEADER STYLES
+   ============================================ */
+
+header {
+    background-color: #0056b3;
+    padding: 15px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    color: #7ed321;
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.logo-text span {
+    color: white;
+}
+
+.tagline {
+    color: #7ed321;
+    font-size: 0.7rem;
+    margin-left: 5px;
+    font-style: italic;
+}
+
+/* Navigation */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #7ed321;
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+
+.hero {
+    margin-top: 80px;
+    position: relative;
+    height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* ============================================
+   SECTION STYLES
+   ============================================ */
+
+section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    color: #0056b3;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* ============================================
+   ETHOS SECTION
+   ============================================ */
+
+.ethos-section {
+    background-color: white;
+    text-align: center;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-placeholder {
+    aspect-ratio: 16/9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    min-height: 400px;
+}
+
+.video-error {
+    text-align: center;
+    padding: 20px;
+}
+
+.error-icon {
+    width: 60px;
+    height: 60px;
+    border: 3px solid #666;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2rem;
+    color: #666;
+}
+
+.video-link {
+    color: white;
+    text-decoration: underline;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.ethos-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* ============================================
+   GREEN HEART SECTION
+   ============================================ */
+
+.green-heart-section {
+    background-color: #f9f9f9;
+}
+
+.green-heart-title {
+    text-align: center;
+    color: #0056b3;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.image-collage {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.collage-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.products-text {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.product-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.product-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ============================================
+   QUALITY ASSURANCE SECTION
+   ============================================ */
+
+.quality-section {
+    background-color: white;
+    padding: 40px 20px;
+}
+
+.quality-card {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 3px solid #0056b3;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+}
+
+.quality-icon {
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.quality-icon svg {
+    width: 120px;
+    height: 120px;
+}
+
+.quality-content h2 {
+    color: #0056b3;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.quality-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* ============================================
+   BANNER SECTION
+   ============================================ */
+
+.banner {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=1200') center/cover;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.banner-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.sustainable-badge {
+    width: 80px;
+    height: 80px;
+    background-color: #7ed321;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+footer {
+    background-color: #0056b3;
+    color: white;
+    padding: 60px 20px 40px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 2rem;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.footer-logo span {
+    color: #7ed321;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: background-color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.site-map {
+    margin-top: 40px;
+}
+
+.site-map h3 {
+    color: #7ed321;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    font-family: cursive;
+}
+
+.site-map-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.site-map a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.site-map a:hover {
+    color: #7ed321;
+}
+
+/* ============================================
+   FLOATING CALL & WHATSAPP BUTTONS
+   ============================================ */
+
+.floating-buttons {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+
+.floating-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.floating-btn:hover {
+    transform: scale(1.1) translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.floating-btn:active {
+    transform: scale(0.95);
+}
+
+/* Call Button */
+.call-btn {
+    background: linear-gradient(135deg, #0056b3 0%, #007bff 100%);
+    border: 3px solid white;
+    animation: pulse-blue 2s infinite;
+}
+
+.call-btn svg {
+    width: 28px;
+    height: 28px;
+    fill: white;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    border: 3px solid white;
+    animation: pulse-green 2s infinite;
+    animation-delay: 0.5s;
+}
+
+.whatsapp-btn svg {
+    width: 32px;
+    height: 32px;
+    fill: white;
+}
+
+/* Button Labels (Tooltip) */
+.btn-label {
+    position: absolute;
+    right: 70px;
+    background-color: #333;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.floating-btn:hover .btn-label {
+    opacity: 1;
+    visibility: visible;
+    right: 75px;
+}
+
+/* Pulse Animations */
+@keyframes pulse-blue {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 86, 179, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 20px rgba(0, 86, 179, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 86, 179, 0);
+    }
+}
+
+@keyframes pulse-green {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* ============================================
+   MOBILE CONTACT BAR
+   ============================================ */
+
+.mobile-contact-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    z-index: 999;
+    padding: 10px;
+}
+
+.mobile-contact-bar-inner {
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.mobile-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.mobile-call {
+    background-color: #0056b3;
+}
+
+.mobile-whatsapp {
+    background-color: #25d366;
+}
+
+.mobile-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: white;
+}
+
+.mobile-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #0056b3;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Hero */
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    /* Image Collage */
+    .image-collage {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Product Images */
+    .product-images {
+        grid-template-columns: 1fr;
+    }
+
+    /* Quality Card */
+    .quality-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .quality-icon svg {
+        width: 80px;
+        height: 80px;
+    }
+
+    /* Banner */
+    .banner-content {
+        flex-direction: column;
+    }
+
+    /* Footer */
+    .site-map-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Floating Buttons - Hide on mobile */
+    .floating-buttons {
+        display: none;
+    }
+
+    /* Mobile Contact Bar - Show on mobile */
+    .mobile-contact-bar {
+        display: block;
+    }
+
+    /* Add padding to footer for mobile bar */
+    footer {
+        padding-bottom: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 1.8rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .green-heart-title {
+        font-size: 1.4rem;
+    }
+
+    .hero {
+        height: 250px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .collage-img {
+        height: 150px;
+    }
+
+    .product-img {
+        height: 200px;
+    }
+
+    .quality-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .ethos-text,
+    .products-text {
+        font-size: 1rem;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.text-center {
+    text-align: center;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+    background-color: #0056b3;
+    color: white;
+}
+
+/* Focus styles for accessibility */
+a:focus,
+button:focus {
+    outline: 2px solid #7ed321;
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    header,
+    footer,
+    .floating-buttons,
+    .mobile-contact-bar {
+        display: none !important;
+    }
+
+    .hero {
+        margin-top: 0;
+        height: auto;
+        page-break-after: avoid;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+}

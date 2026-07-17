@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comply - Such Wood | Kenya's Leading Producer of Sustainable Wood Products</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="header-container">
+    <div class="logo">
+      <div class="logo-text"><span>Comply</span></div>
+      <div class="tagline">Touch wood</div>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()" aria-label="menu" role="button">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</header>
+
+<!-- Navigation -->
+<nav id="mainNav">
+  <ul class="nav-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li class="has-dropdown">
+      <a href="products.html" onclick="toggleDropdown(this, event)">
+        PRODUCTS <i class="fas fa-chevron-down"></i>
+      </a>
+      <ul class="dropdown">
+        <li><a href="boards.html">Boards</a></li>
+        <li><a href="doors.html">Doors</a></li>
+        <li><a href="decofloor.html">DecoFloor</a></li>
+        <li><a href="furniture.html">Furniture</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="colorchart.html">Color Chart</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="community.html" onclick="toggleDropdown(this, event)">
+        MY COMMUNITY <i class="fas fa-chevron-down"></i>
+      </a>
+      <ul class="dropdown">
+        <li><a href="comply.html">Comply</a></li>
+        <li><a href="reforestation.html">Reforestation</a></li>
+        <li><a href="csr.html">Corporate Social Responsibility</a></li>
+      </ul>
+    </li>
+    <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-text-box">
+      <h2>Kenya's leading producer of sustainable processed wood products and furniture</h2>
+      <p>We take pride in creating locally manufactured wood products & furniture whilst utilising sustainable wood processing technologies.</p>
+      <div class="sustainable-badge">
+        <i class="fas fa-leaf"></i>
+        <span>SUSTAINABLE<br>WOOD</span>
+      </div>
+    </div>
+    <div class="hero-slider">
+      <img src="images/deco.jpg" alt="Deco Floor" id="heroSlider" class="slider-image">
+      <div class="slider-arrow left" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></div>
+      <div class="slider-arrow right" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></div>
+      <div class="slider-label" id="slideLabel">Deco Floor</div>
+      <div class="slider-controls">
+        <div class="slider-dot active" onclick="goToSlide(0)"></div>
+        <div class="slider-dot" onclick="goToSlide(1)"></div>
+        <div class="slider-dot" onclick="goToSlide(2)"></div>
+        <div class="slider-dot" onclick="goToSlide(3)"></div>
+        <div class="slider-dot" onclick="goToSlide(4)"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+    <section class="products-section" id="products">
+        <h2>MANUFACTURERS OF QUALITY:</h2>
+        <div class="products-grid">
+            <div class="product-item">
+                <div class="product-color mdf"></div>
+                <span>MDF</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color particle"></div>
+                <span>Particle Boards</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color plywood"></div>
+                <span>Plywood</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color block"></div>
+                <span>Block Boards</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color ceiling"></div>
+                <span>Ceiling Boards</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color laminated"></div>
+                <span>Laminated Flooring</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color prelam"></div>
+                <span>Pre-laminated Boards</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color flush"></div>
+                <span>Flush Boards</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color veneer"></div>
+                <span>Veneer Products</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color poles"></div>
+                <span>Power Transmission Poles</span>
+            </div>
+            <div class="product-item">
+                <div class="product-color furniture"></div>
+                <span>Furniture Products</span>
+            </div>
+        </div>
+    </section>
+
+<!-- Products Preview -->
+<section class="our-products" id="products">
+  <h2>OUR PRODUCTS</h2>
+  <div class="product-category" id="doors">
+    <div class="product-images">
+      <img src="images/door1.jpg" alt="Door 1">
+      <img src="images/door2.jpg" alt="Door 2">
+      <img src="images/door3.jpg" alt="Door 3">
+    </div>
+    <h3>Comply Doors</h3>
+    <p>Get more from your wide variety of doors... <a href="products.html#doors" class="learn-more">Learn more</a></p>
+  </div>
+  <div class="product-category" id="boards">
+    <div class="product-images single">
+      <img src="images/boards.jpg" alt="Boards">
+    </div>
+    <h3>Comply Boards</h3>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery-section" id="gallery">
+  <h2>GALLERY</h2>
+  <div class="gallery-filters">
+    <button class="filter-btn active" onclick="filterGallery('all', this)">ALL</button>
+    <button class="filter-btn" onclick="filterGallery('commercial', this)">COMMERCIAL</button>
+    <button class="filter-btn" onclick="filterGallery('office', this)">OFFICE</button>
+    <button class="filter-btn" onclick="filterGallery('residential', this)">RESIDENTIAL</button>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item residential"><img src="images/residential1.jpg" alt="Residential"></div>
+    <div class="gallery-item commercial"><img src="images/commercial1.jpg" alt="Commercial"></div>
+    <div class="gallery-item office"><img src="images/office1.jpg" alt="Office"></div>
+  </div>
+  <p style="text-align:center;margin-top:16px;"><a href="gallery.html">View full gallery</a></p>
+</section>
+
+<!-- CSR -->
+<section class="csr-section" id="csr">
+  <h2>CORPORATE SOCIAL RESPONSIBILITY</h2>
+  <img src="images/treeplanting.jpg" alt="CSR" class="csr-image">
+  <div class="csr-text">
+    <p>Comply is a company that values the environment within which it operates, both socially and environmentally.</p>
+    <a href="about.html#csr" class="learn-more">Learn more..</a>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-section" id="contact">
+  <div class="contact-form">
+    <div class="mahogany-banner">
+      <img src="images/mahogany.jpg" alt="Mahogany">
+      <span class="mahogany-text">MAHOGANY</span>
+    </div>
+    <form id="contactForm">
+      <div class="form-group"><input name="name" type="text" placeholder="Name" required></div>
+      <div class="form-group"><input name="email" type="email" placeholder="Email" required></div>
+      <div class="form-group"><textarea name="message" placeholder="Message" required></textarea></div>
+      <button type="submit" class="send-btn">SEND MESSAGE</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-banner">
+    <p>"We take pride in creating locally manufactured wood products and furniture utilizing sustainable wood processing technologies."</p>
+  </div>
+  <div class="footer-content">
+    <div class="site-map">
+      <h3>Quick Tabs</h3>
+      <div class="site-map-grid">
+        <a href="index.html#home" class="nav-tab">Home</a>
+        <a href="doors.html" class="nav-tab">Doors</a>
+        <a href="reforestation.html" class="nav-tab">Comply Reforestation</a>
+        <a href="laminate.html" class="nav-tab">Laminate Options</a>
+        <a href="about.html" class="nav-tab">About</a>
+        <a href="boards.html" class="nav-tab">Boards</a>
+        <a href="csr.html" class="nav-tab">Corporate Social Responsibility</a>
+        <a href="furniture.html" class="nav-tab">Furniture</a>
+        <a href="decofloor.html" class="nav-tab">DecoFloor</a>
+        <a href="contact.html" class="nav-tab">Contact</a>
+        <a href="quote.html" class="nav-tab">Ask for Quote</a>
+      </div>
+    </div>
+    <div class="social-icons">
+      <a href="https://wa.me/254797683275" target="_blank" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://m.me/YourPageName" target="_blank" class="social-icon messenger"><i class="fab fa-facebook-messenger"></i></a>
+      <a href="https://facebook.com/YourPageName" target="_blank" class="social-icon facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://instagram.com/YourHandle" target="_blank" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://twitter.com/YourHandle" target="_blank" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.tiktok.com/@YourHandle" target="_blank" class="social-icon tiktok"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+   <!-- Copyright -->
+  <div class="footer-copyright">
+    <p>© Comply 2026 – All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- Floating Chat Buttons -->
+<div class="floating-chat">
+  <!-- WhatsApp -->
+  <a href="https://wa.me/254797683275" target="_blank" class="chat-btn whatsapp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <!-- Messenger -->
+  <a href="https://m.me/YourPageName" target="_blank" class="chat-btn messenger">
+    <i class="fab fa-facebook-messenger"></i>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
